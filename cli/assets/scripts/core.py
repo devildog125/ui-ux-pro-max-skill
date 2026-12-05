@@ -115,6 +115,7 @@ STACK_CONFIG = {
     "laravel":          {"file": "stacks/laravel.csv"},
     "javafx":           {"file": "stacks/javafx.csv"},
     "wpf":              {"file": "stacks/wpf.csv"},
+    "blazor":           {"file": "stacks/blazor.csv"},  # .NET web UI stack, grouped with the other .NET stacks
     "winui":            {"file": "stacks/winui.csv"},
     "avalonia":         {"file": "stacks/avalonia.csv"},
     "uno":              {"file": "stacks/uno.csv"},
@@ -177,6 +178,7 @@ STACK_CURRENT_APPLICABILITY = {
     "uwp": "uwp legacy",
     "winui": "winui current",
     "wpf": "wpf current",
+    "blazor": "blazor current",  # validate_data requires Applies To to match this
     "uno": "uno current",
     "javafx": "javafx 26",
     "threejs": "threejs 0.185.1",

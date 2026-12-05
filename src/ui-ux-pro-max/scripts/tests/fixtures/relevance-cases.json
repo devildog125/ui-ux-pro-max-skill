@@ -41,6 +41,7 @@
       "laravel",
       "javafx",
       "wpf",
+      "blazor",
       "winui",
       "avalonia",
       "uno",
@@ -1605,6 +1606,48 @@
           "identity": {
             "Category": "Performance",
             "Guideline": "Use VirtualizingStackPanel for large lists"
+          },
+          "grade": 2
+        }
+      ],
+      "tags": [
+        "stack-positive",
+        "paraphrase"
+      ],
+      "notes": "Behavioral description of list virtualization."
+    },
+    {
+      "id": "stack-blazor-editform-validation",
+      "split": "calibration",
+      "mode": "stack",
+      "query": "Blazor EditForm DataAnnotationsValidator form validation",
+      "stack": "blazor",
+      "judgments": [
+        {
+          "identity": {
+            "Category": "Forms",
+            "Guideline": "Pair EditForm with DataAnnotationsValidator"
+          },
+          "grade": 2
+        }
+      ],
+      "tags": [
+        "stack-positive",
+        "exact-intent"
+      ],
+      "notes": "Canonical Blazor form validation setup."
+    },
+    {
+      "id": "stack-blazor-virtualization",
+      "split": "held_out",
+      "mode": "stack",
+      "query": "keep a huge Blazor list fast by only rendering the rows on screen",
+      "stack": "blazor",
+      "judgments": [
+        {
+          "identity": {
+            "Category": "Performance",
+            "Guideline": "Virtualize long lists"
           },
           "grade": 2
         }

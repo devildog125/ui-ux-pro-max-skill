@@ -5,7 +5,7 @@
 # by a botched merge).
 #
 # Usage:  scripts/smoke-stacks.sh [query]
-# Env:    EXPECTED_STACK_COUNT — default 23. Bump deliberately when adding
+# Env:    EXPECTED_STACK_COUNT — default 24. Bump deliberately when adding
 #         or removing a stack so accidental drift still fails loudly.
 #
 # Exit codes:
@@ -20,7 +20,7 @@ SCRIPTS_DIR="$REPO_ROOT/src/ui-ux-pro-max/scripts"
 SEARCH="$SCRIPTS_DIR/search.py"
 
 QUERY_OVERRIDE="${1:-}"
-EXPECTED_COUNT="${EXPECTED_STACK_COUNT:-23}"
+EXPECTED_COUNT="${EXPECTED_STACK_COUNT:-24}"  # 24 since the Blazor stack was added
 
 smoke_query() {
   case "$1" in
@@ -42,6 +42,7 @@ smoke_query() {
     laravel) echo "reusable Laravel Blade UI components" ;;
     javafx) echo "launch JavaFX UI from an Application subclass" ;;
     wpf) echo "WPF INotifyPropertyChanged data binding updates" ;;
+    blazor) echo "Blazor component parameters and EventCallback" ;;  # smoke query for the new blazor stack
     winui) echo "WinUI InfoBar for status messages" ;;
     avalonia) echo "Avalonia XAML namespace declaration" ;;
     uno) echo "Uno Platform WinUI XAML API surface" ;;

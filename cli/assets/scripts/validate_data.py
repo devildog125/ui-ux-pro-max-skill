@@ -134,6 +134,7 @@ STACK_OFFICIAL_HOSTS = {
     "uwp": {"learn.microsoft.com"},
     "winui": {"learn.microsoft.com"},
     "wpf": {"learn.microsoft.com"},
+    "blazor": {"learn.microsoft.com"},  # official Blazor docs live on Microsoft Learn
     "uno": {"platform.uno"},
     "javafx": {"openjfx.io", "mkpaz.github.io", "www.w3.org"},
     "threejs": {"threejs.org", "github.com", "www.npmjs.com", "www.w3.org"},
